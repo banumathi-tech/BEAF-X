@@ -1,0 +1,38 @@
+# Environment files (never commit real secrets)
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / Vite frontend (for future phases)
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local logs & temp files
+*.log
+.DS_Store
+Thumbs.db
+
+# Private encrypted evidence storage (never commit ciphertext or temp files)
+private_storage/
+backend/private_storage/
+
+# Validator private keys (never commit Ed25519 private keys)
+validator_keys/
+private_storage/validator_keys/
+backend/validator_keys/
+# Additional protection for local data
+*.enc
+*.db
+*.sqlite
+*.sqlite3
